@@ -1,5 +1,5 @@
 # Week 1 -  9 January 2018
-* dfd
+* 
 * 
 * 
 *
