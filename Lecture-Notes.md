@@ -3,7 +3,7 @@ Week 1 -  9 January 2018
 ## h2
 ### h3
 
-Week 2 -  16 January 2018
+Week 2 -  16 January 2018  
 Week 3 -  23 January 2018
 Week 4 -  30 January 2018
 Week 5 -  6 February 2018 
