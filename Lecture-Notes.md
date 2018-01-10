@@ -35,8 +35,9 @@
   * "::" is a scope resolution operator 
   * "std::" tells the compiler to look for identifiable "cout" in the namespace "std"
   * << or >> --> the arrow points to the destination
-  * namespace --> 
-*
+  * namespace --> a declarative region that provides scope
+
+* 
 * 
 *
 *
