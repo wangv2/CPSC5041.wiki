@@ -13,7 +13,7 @@
   * Email Mishra when you use late days, stating how many you are using and the balance left
 
 
-* **C++ programming in Linux **
+* C++ programming in Linux
   * Why C++?
     * Performance: C++ is faster, C++ can "talk to" hardware of a machine using pointers 
     * Flexibility: C++ is available for Windows and Linux
@@ -68,7 +68,31 @@
  
 
 # Week 2 -  16 January 2018  
+###
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
 # Week 3 -  23 January 2018  
+###
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
 # Week 4 -  30 January 2018  
 # Week 5 -  6 February 2018   
 # Week 6 -  13 February 2018  
