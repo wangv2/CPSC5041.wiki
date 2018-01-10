@@ -1,7 +1,7 @@
 # Week 1 -  9 January 2018
 ###
 * Mishra's interests 
-  * Green computing - create algorithms that reduce energy of 
+  * Green computing - create algorithms that reduce energy of programs 
   * Creating programs that reduces energy consumption of building as as example   
 * Make sure to use the email address with no numbers (mishraa@seattleu.edu)
 * Course requirements 
@@ -13,12 +13,12 @@
   * Email Mishra when you use late days, stating how many you are using and the balance left
 
 
-* C++ programming in Linux 
+*** C++ programming in Linux **
   * Why C++?
     * Performance: C++ is faster, C++ can "talk to" hardware of a machine using pointers 
     * Flexibility: C++ is available for Windows and Linux
     
-* Imperative-style programming 
+*** Imperative-style programming **
   * Imperative programming focuses on describing HOW a program operates (specifying the details) 
   * Declarative programming focuses on describing WHAT the program should do 
 
@@ -47,10 +47,24 @@
   * classes and structs are ALMOST the same thing except... 
      * STRUCTS are PRIVATE by default
      * CLASSES are PUBLIC by default 
-*
-*
-* 
-*
+
+* File handling
+  * Reading and writing from files requires C++ library fstream 
+  * include header files <iostream>, <fstream> is C++ source file 
+  * fstream defines the following data types: 
+    * ofstream --> the output file; to create files and write into files 
+    * ifstream --> the input file; to read information from files 
+    * fstream  --> represents the file stream generally; has capability of both ofstream and ifstream 
+  * Before reading or writing into a file, it must be opened 
+    * filename specifies the name and location of the file 
+    * The mode specifies the mode in which to open such as read, or write, etc. 
+* first open to file, then write into the file 
+* cin.getline (a more proper way of taking string inputs) 
+  * the example says you are reading a maximum size of 100 characers 
+* outfile << data --> in this case the outfile is the destination, data variable is the source of data
+* when you are done with the file, close it
+* open file in read mode 
+  * infile >> data; --> the file's data reads in to the data variable, which is the destination 
  
 
 # Week 2 -  16 January 2018  
