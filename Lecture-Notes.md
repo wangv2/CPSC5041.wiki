@@ -37,8 +37,16 @@
   * << or >> --> the arrow points to the destination
   * namespace --> a declarative region that provides scope
 
-* 
-* 
+* Passing array in a function 
+  * In C++, when an array is passed to a function, the array is not totally passed to the function! One the first element is passed. 
+  * Arrays are passed as pointers!! Passed as a pointer to the first element
+  * The entire array is not completely copied
+
+* Classes 
+  * a way to specify user defined data types (vs. primitive data types that are built in) 
+  * classes and structs are ALMOST the same thing except... 
+     * STRUCTS are PRIVATE by default
+     * CLASSES are PUBLIC by default 
 *
 *
 * 
