@@ -69,8 +69,11 @@
 
 # Week 2 -  16 January 2018  
 ###
-* 
-* 
+* Outline
+  * pointers
+  * parameter passing using pointers 
+  * pointer arithmetic 
+  * dynamic memory allocation  
 * 
 * 
 * 
