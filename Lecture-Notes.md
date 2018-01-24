@@ -85,11 +85,27 @@
 
 # Week 3 -  23 January 2018  
 ###
-* 
-* 
-* 
-* 
-* 
+* Multi core processors 
+  * dual care has 2 processing units
+  * quad core has 2 processing units
+  * a multipliable processors holds two full execution units integrated on one, single chip
+  * This means that multiple processes that can be executed at the same time 
+  * As long as your program is on a single thread, it will only use more processor at a time 
+  * faster than having multiple processors each on their own chip because communication with off-chips are slow; processing elements are "closer" and has a higher bandwidth. 
+
+* Processors are everywhere! 
+  * Ex: disposable computers (RFID greeting cards), micro-controllers (watches, cars), portable computers (cell phones, tablets), video game systems(XBOX), personal computers (desktop, laptop), specialized processors, servers, collection of workstations 
+
+Data representation
+* bit: most basic unit of information in a computer 
+  * two states
+    * 1: on, true, low
+    * 0: off, false, high 
+* byte: a group of eight bits (1B = 8-bits) 
+* word: a contiguous group of bytes
+* nibble: 4 bits
+
+Converting binary numbers into decimals 
 * 
 * 
 * 
